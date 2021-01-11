@@ -14,3 +14,8 @@ Get random bytes from OPTIGA Trust:
 `get_random_bytes(8)`
 
 # Be happy
+Your output should look something like this (bytes are random)
+```
+Loaded: liboptigatrust-libusb-win-i686.dll
+b'\xfbX\xebS\xb0\xd3\xbfg'
+```                                                                                                                                                                                                                                                                                                                                                                                       
