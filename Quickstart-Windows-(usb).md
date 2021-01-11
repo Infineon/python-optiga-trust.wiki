@@ -1,3 +1,6 @@
+# Connect OPTIGA Trust
+Use any FTDI USB-HID/I2C Converter board to connect OPTIGA via USB to your windows machine.
+
 # Install Python 3.x
 Get python here [here](https://www.python.org/downloads/) and install.
 
