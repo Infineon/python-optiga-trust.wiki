@@ -5,10 +5,12 @@ Get python here [here](https://www.python.org/downloads/) and install.
 `pip3 install asn1crypto oscrypto optigatrust`
 
 # Open python shell (goto windows shell and type `python`)
-Include OPTIGA Trust python library
+Include OPTIGA Trust python library:
+
 `from optigatrust.rand import *`
 
-Get random bytes from OPTIGA Trust
+Get random bytes from OPTIGA Trust:
+
 `get_random_bytes(8)`
 
 # Be happy
