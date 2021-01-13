@@ -5,7 +5,7 @@ Use any FTDI USB-HID/I2C Converter board to connect OPTIGA Trust via USB to your
 Get python here [here](https://www.python.org/downloads/) and install.
 
 # Open windows shell and run:
-`pip3 install optigatrust` (should install depency asn1crypto oscrypto )
+`pip3 install optigatrust` (should install depency asn1crypto)
 
 # Open python shell (goto windows shell and type `python`)
 Include OPTIGA Trust python library:
